@@ -90,7 +90,7 @@ No custom netifd protocol is required.
 As an OpenWrt feed (optional):
 
 ```sh
-echo 'src-git iptv https://github.com/yveming/iptv-nd.git' >> feeds.conf
+echo 'src-git iptv https://github.com/cc201008/iptv-nd.git' >> feeds.conf
 ./scripts/feeds update iptv
 ./scripts/feeds install kmod-iptv luci-app-iptv
 ```

@@ -7,7 +7,7 @@ Archived: 2026-11-08
 - Source tree: `HG5582A/work/openwrt-pon-hg5582a`
 - Branch: `hg5582a-work`
 - HEAD: `ead24ef897` (2026-11-02)
-- Driver feed: `feeds/pon_drivers`, origin `yveming/openwrt-pon-drivers`
+- Driver feed: `feeds/pon_drivers`, origin `cc201008/openwrt-pon-drivers`
 - Driver base: `04adfaf`
 - Local driver commits (5 ahead of origin/main):
 
